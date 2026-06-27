@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Portfolio WebSite</title>
+
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+</head>
+
+<body>
+
+    <header class="active">
+        <a href="#" class="logo">Ankit</a>
+
+        <i class="bx bx-menu" id="menu-icon"></i>
+
+
+        <nav>
+            <a href="#" class="active">Home</a>
+            <!-- <a href="#">Services</a> -->
+            <a href="#">Resume</a>
+            <a href="#">Portfolio</a>
+            <a href="#">Contact</a>
+        </nav>
+    </header>
+
+    <!--bars  background-->
+
+    <div class="bars-box active">
+        <div class="bar" style="--i:6;"></div>
+        <div class="bar" style="--i:5;"></div>
+        <div class="bar" style="--i:4;"></div>
+        <div class="bar" style="--i:3;"></div>
+        <div class="bar" style="--i:2;"></div>
+        <div class="bar" style="--i:1;"></div>
+    </div>
+
+    <!--Home Section-->
+
+    <section class="home active">
+        <div class="home-detail">
+            <h1>Ankit Rajput</h1>
+            <h2>I'am
+                <span style="--i:4;" data-text="Coder">Coder</span>
+                <span style="--i:3;" data-text="Data scintist">Data scintist</span>
+                <span style="--i:2;" data-text="AI Engineer">AI Engineer</span>
+                <span style="--i:1;" data-text="Future visionary">Future visionary</span>
+            </h2>
+            <p>🚀 I'm a passionate learner, explorer, and developer who loves to build intelligent systems and solve
+                real-world problems using Data Science, Machine Learning, and Artificial Intelligence.</p>
+            <div class="btn-sci">
+                <a href="resume.pdf" class="btn">Download CV</a>
+                <div class="sci">
+                    <a href="https://github.com/Ankitrajput07"><i class='bx bxl-github'></i></a>
+                    <a
+                        href="https://www.linkedin.com/in/ankit-rajput-7969b0224?utm_source=share_via&utm_content=profile&utm_medium=member_android"><i
+                            class='bx bxl-linkedin'></i></a>
+                    <a href="https://discord.com/channels/@ankit0700382"><i class='bx bxl-discord-alt'></i></a>
+                    <a href="#"><i class='bx bxl-youtube'></i></a>
+
+                </div>
+            </div>
+        </div>
+
+        <div class="home-img">
+            <div class="img-box">
+                <div class="img-item">
+                    <img src="ankit_rajput.png">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--Services Section-->
+
+    <!--resume section-->
+
+    <section class="resume">
+
+        <div class="resume-container">
+
+            <div class="resume-box">
+                <h2>Why Hire Me?</h2>
+                <p class="desc">I think in this AI era where everythingh move in Artificial inteligent(AI),Now in this
+                    time very importent thingh to hiring like this person who understand it.</p>
+                <button class="resume-btn active">Experienc</button>
+                <button class="resume-btn">Education</button>
+                <button class="resume-btn">Skills</button>
+                <button class="resume-btn">About Me</button>
+            </div>
+
+            <div class="resume-box">
+                <div class="resume-detail experience active">
+                    <h2 class="heading">My <span>Experienc</span></h2>
+                    <p class="desc">I have no experienc about indestry but i made lots of project than i learned and
+                        understand new skills. </p>
+                    <div class="resume-list">
+                        <div class="resume-item">
+                            <p class="year">2025 - Present</p>
+                            <h3>Artificial inteligent and machine Learning(AI/ML)</h3>
+                            <p class="company">B.tech in AI/ML(PPSU)</p>
+                            <p>AI Become a next level in 5 to 10 year so, very importent to understand it.</p>
+                        </div>
+                        <div class="resume-item">
+                            <p class="year">2024 - 2025</p>
+                            <h3>Data cleaning and analysing</h3>
+                            <p class="company">E-light institute</p>
+                            <p>i like to playing with data using python,numpy,pandas,matplotlib,seaborn and cleane data
+                                so that we will make prediction on this data</p>
+                        </div>
+                        <div class="resume-item">
+                            <p class="year">2023 - 2024</p>
+                            <h3>Web Developer</h3>
+                            <p class="company">E-light institute</p>
+                            <p>i understanding Web Devolpment very well and i trying to using Ai in this work to imporve
+                                my productivity</p>
+                        </div>
+                        <div class="resume-item">
+                            <p class="year">2022 - 2023</p>
+                            <h3>Course on Computer Concepts(CCC)</h3>
+                            <p class="company">Indira computer classes</p>
+                            <p>i learned basics of computetr how to use excel,wordprese and so on...</p>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="resume-detail Education">
+                    <h2 class="heading">My <span>Education</span></h2>
+                    <p class="desc">Without Education people not get, knowleg Without knowleg he's not get
+                        decision,Without decision he's not get action and actionless person is Died.</p>
+                    <div class="resume-list">
+                        <div class="resume-item">
+                            <p class="year">2025</p>
+                            <h3>B.tech in AI/ML</h3>
+                            <p class="company">PP SAVARNI USINVERSITY</p>
+                            <p>Currently i am Learning in PP SAVARNI USINVERSITY for my b.tech degree.</p>
+                        </div>
+                        <div class="resume-item">
+                            <p class="year">2024</p>
+                            <h3>12th With Science Affiliated Societies</h3>
+                            <p class="company">Nani naroli welfer hight school</p>
+                            <p>I have done my 12th with science, I think according to me 1 to 12th Education is very
+                                importent for all people it's not only for memorizing evrything and pass exam but the
+                                Education aie is understand the neture how's smallest particals conected with ous and
+                                how it's work. </p>
+                        </div>
+
+                        <div class="resume-item">
+                            <p class="year">2024 - 2025</p>
+                            <h3>Advance python</h3>
+                            <p class="company">E-light institute</p>
+                            <p>I have done my advance python Course in e-light institute form varanasi.</p>
+                        </div>
+
+                        <div class="resume-item">
+                            <p class="year">2023 - 2024</p>
+                            <h3>Course on Computer Concepts(CCC)</h3>
+                            <p class="company">Indira computer class</p>
+                            <p>I have done my ccc Course in Indira computer classes</p>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="resume-detail skills">
+                    <h2 class="heading">My <span>Skills</span></h2>
+                    <p class="desc">I have a good understanding in this skills</p>
+                    <div class="resume-list">
+                        <div class="resume-item">
+                            <i class="bx bxl-html5"></i>
+                            <span>HTML5</span>
+                        </div>
+                        <div class="resume-item">
+                            <i class="bx bxl-css3"></i>
+                            <span>CSS3</span>
+                        </div>
+                        <div class="resume-item">
+                            <i class="bx bxl-javascript"></i>
+                            <span>JavaScript</span>
+                        </div>
+                        <div class="resume-item">
+                            <i class="fa-brands fa-python"></i>
+                            <span>Advance python</span>
+                        </div>
+                        <div class="resume-item">
+                            <i class="fa-solid fa-database"></i>
+                            <span>Mysql database</span>
+                        </div>
+                        <div class="resume-item">
+                            <i class="fa-solid fa-magnifying-glass-chart"></i>
+                            <span>Data cleaning</span>
+                        </div>
+                        <div class="resume-item">
+                            <i class="fa-solid fa-copyright"></i>
+                            <span> C Language</span>
+                        </div>
+                        <div class="resume-item">
+                            <i class="fa-solid fa-keyboard"></i>
+                            <span>Ai Prompt</span>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="resume-detail about">
+                    <h2 class="heading">About<span> Me</span></h2>
+                    <p class="desc"></p>
+                    <div class="resume-list">
+                        <div class="resume-item">
+                            <p>Name<span>Ankit Rajput</span></p>
+                        </div>
+                        <div class="resume-item">
+                            <p>Gender<span>Male</span></p>
+                        </div>
+                        <div class="resume-item">
+                            <p>Age<span></span>20 Years Old</p>
+                        </div>
+                        <div class="resume-item">
+                            <p>Status<span></span>Single</p>
+                        </div>
+                        <div class="resume-item">
+                            <p>City<span>varanasi(banarase)</span></p>
+                        </div>
+                        <div class="resume-item">
+                            <p>Nationality<span>Indian</span></p>
+                        </div>
+                        <div class="resume-item">
+                            <p>Fresser<span></span></p>
+                        </div>
+                        <div class="resume-item">
+                            <p>full Time<span>Not - Available</span></p>
+                        </div>
+                        <div class="resume-item">
+                            <p>Freelance<span>Available</span></p>
+                        </div>
+                        <div class="resume-item">
+                            <p>Phone<span>(+91) 7486886721</span></p>
+                        </div>
+                        <div class="resume-item">
+                            <p>Email<span>ankitrajput15557@gmail.com</span></p>
+                        </div>
+                        <div class="resume-item">
+                            <p>Language<span>English, Hindi ,gujrati</span></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <!--Portfolio section-->
+
+    <section class="portfolio">
+        <h2 class="heading">Latest<span>Project</span></h2>
+        <div class="portfolio-container">
+            <div class="portfolio-box">
+                <div class="portfolio-detail active">
+                    <p class="numb">01</p>
+                    <h3>LeadFinder Pro</h3>
+                    <p>
+                        <strong>Automated B2B Lead Generation & SaaS Platform</strong><br><br>
+                        A premium, full-stack SaaS application designed to help marketing agencies find high-ticket
+                        clients on autopilot. The system utilizes a powerful 4-step waterfall pipeline (integrating
+                        Google Places and web scraping) to identify local businesses with a weak online presence. It
+                        features a sleek glassmorphic UI, dynamic subscription pricing with automated Razorpay
+                        integration, and a real-time post-payment email notification system.<br><br>
+                        <strong>Built for:</strong><br>
+                        &bull; Automated B2B lead generation & prospecting<br>
+                        &bull; Identifying high-value agency prospects<br>
+                        &bull; Seamless end-to-end SaaS subscription management<br>
+                        &bull; Premium UI/UX with modern Lottie animations
+                    </p>
+                    <div class="tech">
+                        <p>React, Node.js, Express, Tailwind CSS, Razorpay API, Brevo Email API, Axios, and Google
+                            Places API to create a scalable, revenue-generating SaaS product.</p>
+                    </div>
+                    <div class="live-github">
+                        <a href="https://lead.cosen.online" target="_blank"><i class="bx bx-arrow-back"></i><span>Live
+                                Project</span></a>
+                        <a href="https://github.com/cosenhub07/Leand-finder"><i class="bx bxl-github"></i><span>Github
+                                Repository</span></a>
+                    </div>
+                </div>
+
+                <div class="portfolio-detail">
+                    <p class="numb">02</p>
+                    <h3>Timetable detector </h3>
+                    <p>
+                        <strong>AI-Powered Timetable & Admin Automation System</strong><br><br>
+                        An intelligent campus scheduling and query resolution platform that simplifies timetable
+                        management. The system integrates a custom-trained AI assistant capable of processing queries in
+                        natural languages (Hinglish/English). It also features an advanced admin panel with heuristic
+                        automation that evaluates AI analysis to update live database slots, instantly resolving issues
+                        like canceled classes or empty slots without manual intervention.<br><br>
+                        <strong>Built for:</strong><br>
+                        &bull; Find class status(free/in use),Teacher status(free/in lacture),All classes timetable<br>
+                        &bull; Automated AI-driven admin workflows<br>
+                        &bull; Natural language query resolution<br>
+                        &bull; Real-time database heuristic updates
+                    </p>
+                    <div class="tech">
+                        <p>React (Vite), Express.js, Tailwind CSS, Lottie animations, and custom AI prompting to build a
+                            fully automated, real-time timetable management platform.</p>
+                    </div>
+                    <div class="live-github">
+                        <a href="https://timbel.cosen.online" target="_blank"><i class="bx bx-arrow-back"></i><span>Live
+                                Project</span></a>
+                        <a href="https://github.com/Ankitrajput07/timbel"><i class="bx bxl-github"></i><span>Github
+                                Repository</span></a>
+                    </div>
+                </div>
+
+                <div class="portfolio-detail">
+                    <p class="numb">03</p>
+                    <h3>Algogenie DSA agent</h3>
+                    <p>
+                        <strong>DSA Structured Learning & Solving System</strong><br><br>
+                        An AI-powered DSA (Data Structures & Algorithms) learning and solving system that not only
+                        solves coding problems but also breaks them into structured thinking patterns. The project
+                        organizes each problem into categories, patterns, brute-force logic, optimized insights,
+                        algorithm steps, pseudocode, complexity analysis, common mistakes, and related variations to
+                        help users truly understand problem-solving strategies instead of just memorizing code.<br><br>
+                        <strong>Built for:</strong><br>
+                        &bull; Smarter DSA learning<br>
+                        &bull; AI-based reasoning systems<br>
+                        &bull; Pattern recognition in coding problems<br>
+                        &bull; Future fine-tuning and intelligent tutoring systems
+                    </p>
+                    <div class="tech">
+                        <p>Python, Gemini API, structured JSON datasets,docker, and prompt-engineering techniques to
+                            create an
+                            AI-powered DSA reasoning and structured learning system.</p>
+                    </div>
+                    <div class="live-github">
+                        <a href="#"><i class="bx bx-arrow-back"></i><span>Live Project</span></a>
+                        <a href="https://github.com/Ankitrajput07/AlgoGenie-DSA-solver_agent-testO.1"><i
+                                class="bx bxl-github"></i><span>Github Repository</span></a>
+                    </div>
+                </div>
+
+                <div class="portfolio-detail">
+                    <p class="numb">04</p>
+                    <h3>Cosen</h3>
+                    <p>
+                        <strong>University-Verified Peer-to-Peer Service Marketplace</strong><br><br>
+                        A secure and verified campus marketplace where students can buy and sell skills, such as coding,
+                        design, and tutoring. The platform features an escrow payment system via Razorpay for safe
+                        transactions, real-time Socket.io chat for order coordination, strict university email
+                        verification for trust, and a dedicated reputation system. It acts as a campus operating system
+                        where every student is both a provider and a seeker.<br><br>
+                        <strong>Built for:</strong><br>
+                        &bull; Peer-to-peer campus freelancing<br>
+                        &bull; Secure escrow-based transactions<br>
+                        &bull; Verified student networking<br>
+                        &bull; Real-time communication and coordination
+                    </p>
+                    <div class="tech">
+                        <p>React 19, Tailwind CSS, Node.js, Express, Socket.io, Supabase (PostgreSQL), Razorpay, and
+                            Cloudinary to build a fully functional, production-ready marketplace.</p>
+                    </div>
+                    <div class="live-github">
+                        <a href="https://cosen.online" target="_blank" rel="noopener noreferrer"><i
+                                class="bx bx-arrow-back"></i><span>Live Project</span></a>
+                        <a href="https://github.com/cosenhub07/cosen" target="_blank" rel="noopener noreferrer"><i
+                                class="bx bxl-github"></i><span>Github Repository</span></a>
+                    </div>
+                </div>
+
+            </div>
+            <div class="portfolio-box">
+
+                <div class="portfolio-carousel">
+                    <div class="img-slide">
+                        <div class="img-item">
+                            <video src="project1.mp4" autoplay loop muted playsinline></video>
+                        </div>
+                        <div class="img-item">
+                            <video src="project2.mp4" autoplay loop muted playsinline></video>
+                        </div>
+                        <div class="img-item">
+                            <img src="algogenie_agent2.jpg">
+                        </div>
+                        <div class="img-item">
+                            <img src="cosen_brand_logo.svg">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="navigation">
+                    <button class="arrow-left disabled"><i class="bx bx-chevron-left"></i></button>
+                    <button class="arrow-right"><i class="bx bx-chevron-right"></i></button>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!--Contact section -->
+
+    <section class="contact">
+        <div class="contact-container">
+            <div class="contact-box">
+                <h2>Let's Work Together</h2>
+                <p class="desc">If you are interested to work with me than send message me.</p>
+                <div class="contact-detail">
+                    <i class="bx bxs-phone"></i>
+                    <div class="detail">
+                        <p>Phone</p>
+                        <p>(+91) 7486886721</p>
+                    </div>
+                </div>
+                <div class="contact-detail">
+                    <i class="bx bxs-envelope"></i>
+                    <div class="detail">
+                        <p>Email</p>
+                        <p>ankitrajput15557@gmail.com</p>
+                    </div>
+                </div>
+                <div class="contact-detail">
+                    <i class="bx bxs-map"></i>
+                    <div class="detail">
+                        <p>Address</p>
+                        <p>221403 Uttar Prades varanasi</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-box">
+                <form action="" id="contact-form">
+                    <h2 class="heading">Contact<span>Me!</span></h2>
+                    <div class="field-box">
+                        <input type="text" placeholder="Full Name" name="{{from_name}}" required>
+                        <input type="email" placeholder="Email Address" name="{{from_email}}" required>
+                        <input type="text" placeholder="Phone Number" name="{{from_phone}}" required>
+                        <input type="text" placeholder="Email Subject" name="{{subject}}" required>
+                        <textarea name="" id="" placeholder="Your Message" name="{{message}}" required></textarea>
+                    </div>
+                    <button type="submit" class="btn">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- AI Assistant Chat Widget -->
+    <div class="ai-chat-button" id="ai-chat-button">
+        <i class="bx bx-message-dots"></i>
+    </div>
+
+    <div class="ai-chat-window" id="ai-chat-window">
+        <div class="chat-header">
+            <h3>AI Assistant</h3>
+            <i class="bx bx-x" id="chat-close"></i>
+        </div>
+        <div class="chat-messages" id="chat-messages">
+            <div class="message ai">
+                <p>Hi! I'm Ankit's AI assistant. Ask me anything about his skills, projects, or background!</p>
+            </div>
+        </div>
+        <div class="chat-input-area">
+            <input type="text" id="chat-input" placeholder="Ask a question..." autocomplete="off">
+            <button id="chat-send"><i class="bx bx-send"></i></button>
+        </div>
+    </div>
+
+    <!---custom js-->
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <script src="script.js" defer></script>
+
+</body>
+
+</html>
